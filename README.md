@@ -1,6 +1,6 @@
 # Weiss Schwarz Card CSVs: Every Set Released in CSV Format
 
-Clean, auto-updated CSV checklists for every Weiss Schwarz set (**173 sets**, **31,592 cards**).
+Clean, auto-updated CSV checklists for every Weiss Schwarz set (**174 sets**, **31,907 cards**).
 
 **Browse the full [Weiss Schwarz Card Database](https://weissschwarz.tradingcarddex.com/database)** with high-res card art, 3D card viewer, set statistics, and filters, completely free.
 
@@ -74,6 +74,9 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 - 🌐 [Trading Card Dex](https://tradingcarddex.com)
 - 🎴 [Weiss Schwarz Card Database](https://weissschwarz.tradingcarddex.com/database)
 - 📈 [Cardlytics (TCG Prices & History)](https://cardlytics.app)
+- 📊 [Live TCG Market Dashboard (Notion)](https://tradingcarddex.notion.site/Live-Trading-Card-Market-Dashboard-43aca9362910806ea169f8fbe1ac4956)
+- 🤗 [Hugging Face Datasets (17 Games)](https://huggingface.co/tradingcarddex)
+- 📉 [Kaggle Datasets](https://www.kaggle.com/tradingcarddex)
 - 📌 [Pinterest](https://www.pinterest.com/tradingcarddex/)
 - 𝕏 [Twitter / X](https://x.com/tradingcard_dex)
 - 📘 [Facebook](https://www.facebook.com/tradingcarddex)
@@ -87,7 +90,7 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 
 # Weiss Schwarz Card CSV Index
 
-**Total: 173 sets (31,592 cards)**
+**Total: 174 sets (31,907 cards)**
 
 ## Sets
 
@@ -144,6 +147,7 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 | [Fate/stay night [Unlimited Blade Works] Vol. II](https://weissschwarz.tradingcarddex.com/sets/fate-stay-night-unlimited-blade-works-vol-ii-card-list) | 128 | [`sets/Weiss-Schwarz-Fate-stay-night-Unlimited-Blade-Works-Vol-II.csv`](sets/Weiss-Schwarz-Fate-stay-night-Unlimited-Blade-Works-Vol-II.csv) |
 | [Fate/Zero](https://weissschwarz.tradingcarddex.com/sets/fate-zero-card-list) | 153 | [`sets/Weiss-Schwarz-Fate-Zero.csv`](sets/Weiss-Schwarz-Fate-Zero.csv) |
 | [Fate/Zero Chronicle Set](https://weissschwarz.tradingcarddex.com/sets/fate-zero-chronicle-set-card-list) | 147 | [`sets/Weiss-Schwarz-Fate-Zero-Chronicle-Set.csv`](sets/Weiss-Schwarz-Fate-Zero-Chronicle-Set.csv) |
+| [Forbidden Door](https://weissschwarz.tradingcarddex.com/sets/forbidden-door-card-list) | 315 | [`sets/Weiss-Schwarz-Forbidden-Door.csv`](sets/Weiss-Schwarz-Forbidden-Door.csv) |
 | [Frieren: Beyond Journey’s End](https://weissschwarz.tradingcarddex.com/sets/frieren-beyond-journey-s-end-card-list) | 276 | [`sets/Weiss-Schwarz-Frieren-Beyond-Journey-s-End.csv`](sets/Weiss-Schwarz-Frieren-Beyond-Journey-s-End.csv) |
 | [Fujimi Fantasia Bunko](https://weissschwarz.tradingcarddex.com/sets/fujimi-fantasia-bunko-card-list) | 188 | [`sets/Weiss-Schwarz-Fujimi-Fantasia-Bunko.csv`](sets/Weiss-Schwarz-Fujimi-Fantasia-Bunko.csv) |
 | [Fujimi Fantasia Bunko Vol.2](https://weissschwarz.tradingcarddex.com/sets/fujimi-fantasia-bunko-vol-2-card-list) | 408 | [`sets/Weiss-Schwarz-Fujimi-Fantasia-Bunko-Vol-2.csv`](sets/Weiss-Schwarz-Fujimi-Fantasia-Bunko-Vol-2.csv) |
